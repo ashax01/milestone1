@@ -126,8 +126,8 @@ Testing was completed manually by:
 - The HTML pages were tested using the W3C Validator.
 
 During validation, a few small errors appeared such as:
-![alt text](images/readme/validator-1.png) 
-![alt text](images/readme/validator-2.png)
+![HTML validator results 1](images/readme/validator-1.png)
+![HTML validator results 2](images/readme/validator-2.png)
 - Incorrect charset formatting
 - A typo in the stylesheet link attribute
 
@@ -166,13 +166,13 @@ Steps:
 
 Helpful resources used:
 
--Bootstrap Navbar examples  
+- Bootstrap Navbar examples  
   https://getbootstrap.com/
 
--HTML and CSS reference  
+- HTML and CSS reference  
   https://developer.mozilla.org/
 
--Layout inspiration  
+- Layout inspiration  
   https://www.awwwards.com/
 
 Images were sourced from free stock photography websites:
