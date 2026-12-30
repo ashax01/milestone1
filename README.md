@@ -33,8 +33,6 @@ Users should be able to:
 
 ## User Stories
 
-User Stories
-
 1. As a visitor, I want to land on a homepage that clearly explains what the website is.
 
 - A clear introduction is visible on the homepage.
@@ -64,9 +62,9 @@ User Stories
 
 The website design was kept minimal and clean to ensure readability.
 
-- A dark navigation bar was used to create contrast
-- A light background was chosen to keep the site simple and accessible
-- The layout uses spacing and clear headings to separate content
+- Dark background (`#0d0d0d`) with dark grey content cards (`#222222`) and high-contrast light text (`#f5f5f5`) was chosen for a clean, modern look
+- Bold magenta navigation bar was used to create visual contrast and clearly separate the menu from the page content
+- Soft blue accents were used for interactive elements like the contact form submit button
 
 Inspiration for simple layout ideas was taken from:
 
@@ -83,6 +81,21 @@ Inspiration for simple layout ideas was taken from:
 - Responsive layout using flexbox
 - Simple project card design
 - Footer included on every page
+
+
+## Screenshots
+
+
+### Home Page
+![Home page screenshot](images/readme/home.png)
+
+### About Page
+![About page top section screenshot](images/readme/about.png)
+![About page bottom section screenshot](images/readme/about-2.png)
+
+### Portfolio Page
+![Portfolio page screenshot](images/readme/portfolio.png)
+
 
 
 
@@ -106,19 +119,21 @@ Testing was completed manually by:
 
 ### Validators
 
-- CSS tested using W3C CSS Validator## Validation
+- CSS tested using W3C CSS Validator
+
+## Validation
+
 - The HTML pages were tested using the W3C Validator.
 
 During validation, a few small errors appeared such as:
-![alt text](image-1.png) 
-![alt text](image-2.png)
+![alt text](images/readme/validator-1.png) 
+![alt text](images/readme/validator-2.png)
 - Incorrect charset formatting
 - A typo in the stylesheet link attribute
 
 These were corrected, and all pages now pass validation successfully.
 
 The CSS file was also tested using the W3C Jigsaw Validator with no errors found.
-
 
 
 

@@ -1,7 +1,7 @@
-/* === Simple Modern Dark Theme === */
+/* === Simple Modern Dark Theme with pink accents === */
 :root {
   --bg: #0d0d0d;
-  --card: #141414;
+  --card: #272727;
   --text: #f5f5f5;
   --muted: #b6b6b6;
   --border: #292929;
@@ -28,8 +28,9 @@ h2 { margin: 1rem 0 .5rem; font-size: 1.3rem; }
 .muted { color: var(--muted); }
 
 /* NAV BAR */
+/* Reference: Bootstrap Navbar layout inspiration (https://getbootstrap.com/) */
 header {
-  background: var(--card);
+  background: #b3006e;
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
@@ -52,9 +53,10 @@ nav a {
   border-radius: 6px;
 }
 
+/* Active page styling referenced from MDN aria-current docs (https://mozilla.org) */
 nav a:hover,
 nav a[aria-current="page"] {
-  background: #1c1c1c;
+  background: #333333;
   color: #dfe8ff;
 }
 
