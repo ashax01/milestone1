@@ -95,19 +95,6 @@ Inspiration for simple layout ideas was taken from:
 - Footer included on every page
 
 
-## Screenshots
-
-
-### Home Page
-![Home page screenshot](images/readme/home.png)
-
-### About Page
-![About page top section screenshot](images/readme/about.png)
-![About page bottom section screenshot](images/readme/about-2.png)
-
-### Portfolio Page
-![Portfolio page screenshot](images/readme/portfolio.png)
-
 
 
 
