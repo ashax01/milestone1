@@ -39,17 +39,27 @@ Users should be able to:
 - The purpose of the website is explained.
 - The content is easy to read.
 
+![Home page desktop screenshot](images/readme/home.png)
+![Home page mobile screenshot](images/readme/home-mobile.png)
+
 2. As a user, I want to move between pages using a navigation menu.
 
 - Navigation links are visible on every page.
 - Users can move between Home, About and Portfolio pages.
 - The current page is highlighted.
 
+![Navigation menu with active page highlighted](images/readme/home-mobile.png)
+
+
 3. As an assessor, I want to see that the site uses clean HTML and CSS structure.
 
-- Semantic HTML elements are used.
+- Semantics HTML elements are used.
 - CSS is stored in an external stylesheet.
 - Code is organised and readable.
+
+![About page top section](images/readme/about.png)
+![About page contact form](images/readme/about-2.png)
+
 
 4. As a recruiter, I want to view projects in a simple portfolio layout.
 
@@ -57,6 +67,8 @@ Users should be able to:
 - Each project includes information.
 - The layout works on different screen sizes.
 
+![Portfolio cards on desktop](images/readme/portfolio.png)
+![Portfolio cards on mobile](images/readme/portfolio-mobile.png)
 
 ## Design Choices
 
@@ -78,7 +90,7 @@ Inspiration for simple layout ideas was taken from:
 
 - Multi-page website (Home, About, Portfolio)
 - Navigation menu across all pages
-- Responsive layout using flexbox
+- Responsive layout using Flexbox, and CSS Grid
 - Simple project card design
 - Footer included on every page
 
