@@ -116,6 +116,22 @@ Testing was completed manually by:
 - Resizing the browser window to confirm responsive layout
 - Ensuring text remains readable on smaller screens
 
+### Manual Testing Table
+
+| Test Scenario | Expected Result | Actual Result | Pass/Fail |
+| :--- | :--- | :--- | :--- |
+| Navigation links across all pages | Clicking Home, About, and Portfolio loads the correct page and highlights the active tab | All navigation links open the right pages and highlight the current tab | Pass |
+| Desktop responsiveness (1440px) | Portfolio cards display side by side in a clean multi-column grid with no overflow | Cards align evenly in a horizontal grid with readable spacing | Pass |
+| Tablet responsiveness (768px) | Layout adjusts smoothly to medium screen width without horizontal scrolling | Cards wrap cleanly and all text remains readable | Pass |
+| Mobile responsiveness (375px) | Navigation bar and project cards stack vertically to fit narrow phone screens | All elements stack cleanly with zero horizontal scroll | Pass |
+| Browser compatibility (Chrome & Edge) | Colours, fonts, grid layout, and hover effects display consistently across browsers | Site looks and behaves identically in both Chrome and Edge | Pass |
+| Contact form empty field validation | Clicking Send Message with empty fields blocks submission and prompts the user to fill them in | Browser displays required field warning and prevents empty submission | Pass |
+| Contact form email format validation | Entering an email without `@` triggers an invalid email warning | Browser prompts user to enter a valid email address | Pass |
+| Contact form valid submission | Filling in Name, Email, and Message and clicking Send Message submits cleanly without errors | Form submits cleanly and reloads the About page without errors | Pass |
+
+
+
+
 ### Validators
 
 - CSS tested using W3C CSS Validator
@@ -133,6 +149,13 @@ During validation, a few small errors appeared such as:
 These were corrected, and all pages now pass validation successfully.
 
 The CSS file was also tested using the W3C Jigsaw Validator with no errors found.
+
+![Home page HTML validation](images/readme/html-validator-home.png)
+![About page HTML validation](images/readme/html-validator-about.png)
+![Portfolio page HTML validation](images/readme/html-validator-portfolio.png)
+![CSS validation](images/readme/css-validator.png)
+
+
 
 
 
